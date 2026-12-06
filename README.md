@@ -87,7 +87,7 @@ models — where I learned how these models fail, which is what I build on now.
 <p><a href="https://github.com/Ahmad-Hasasneh/Graduation_Project_Demo"><img src="https://img.shields.io/badge/View%20project-F2B632?style=flat-square&logo=github&logoColor=333333" width="116" alt="View project"></a></p>
 </td>
 <td valign="top">
-<p>Traffic lights that respond to real traffic. YOLOv8 and Deep SORT count what is waiting on each approach, so the busier direction gets more green time.</p>
+<p>Traffic lights that respond to real traffic. YOLOv8 and ByteTrack count what is waiting on each approach, so the busier direction gets more green time.</p>
 <p>
 <img src="https://img.shields.io/badge/Computer%20Vision-1F5F4F?style=flat-square" alt="Computer Vision">
 <img src="https://img.shields.io/badge/YOLOv8-1F5F4F?style=flat-square" alt="YOLOv8">
