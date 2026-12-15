@@ -97,6 +97,66 @@ models — where I learned how these models fail, which is what I build on now.
 </tr>
 </table>
 
+## <img src="assets/mark.svg" width="16" height="16" alt=""> Personal builds
+
+*Apps and tools I built for my own daily use, from the idea to the release*
+
+<table>
+<tr>
+<td width="34%" valign="top">
+<p><b>Quran App</b><br><sub>Android · Mac · LG TV</sub></p>
+<p><a href="https://github.com/Ahmad-Hasasneh/quran-app"><img src="https://img.shields.io/badge/View%20project-F2B632?style=flat-square&logo=github&logoColor=333333" width="116" alt="View project"></a><br>
+<a href="https://ahmad-hasasneh.github.io/quran-app/"><img src="https://img.shields.io/badge/Open%20app-F2B632?style=flat-square" width="76" alt="Open app"></a></p>
+</td>
+<td valign="top">
+<p>Listen to the Holy Quran from 240+ reciters. One shared page runs as a phone app, a Mac app and an LG TV app, with offline downloads and playback that continues with the screen off.</p>
+<p>
+<img src="https://img.shields.io/badge/PWA-1F5F4F?style=flat-square" alt="PWA">
+<img src="https://img.shields.io/badge/Swift-1F5F4F?style=flat-square" alt="Swift">
+<img src="https://img.shields.io/badge/webOS-1F5F4F?style=flat-square" alt="webOS">
+</p>
+<p>
+<img src="assets/quran-home.png" width="150" alt="Quran app: the list of reciters">
+<img src="assets/quran-player.png" width="150" alt="Quran app: the player">
+</p>
+</td>
+</tr>
+<tr>
+<td width="34%" valign="top">
+<p><b>Notes</b><br><sub>Android · Mac</sub></p>
+<p><sub>Private app, one account</sub></p>
+</td>
+<td valign="top">
+<p>My daily notes app: text, checklists, photos, voice recordings and files. It works with no internet and syncs between devices; when two devices change the same note, both versions are kept. Optional fingerprint lock.</p>
+<p>
+<img src="https://img.shields.io/badge/PWA-1F5F4F?style=flat-square" alt="PWA">
+<img src="https://img.shields.io/badge/Offline%20First-1F5F4F?style=flat-square" alt="Offline First">
+<img src="https://img.shields.io/badge/Supabase-1F5F4F?style=flat-square" alt="Supabase">
+<img src="https://img.shields.io/badge/WebAuthn-1F5F4F?style=flat-square" alt="WebAuthn">
+</p>
+<p>
+<img src="assets/notes-list.png" width="150" alt="Notes app: the list of notes">
+<img src="assets/notes-note.png" width="150" alt="Notes app: a checklist note">
+</p>
+</td>
+</tr>
+<tr>
+<td width="34%" valign="top">
+<p><b>Claude Code Tools</b><br><sub>Open source</sub></p>
+<p><a href="https://github.com/Ahmad-Hasasneh/claude-skill-switch"><img src="https://img.shields.io/badge/Skill%20Switch-F2B632?style=flat-square&logo=github&logoColor=333333" width="109" alt="Skill Switch"></a><br>
+<a href="https://github.com/Ahmad-Hasasneh/claude-session-status"><img src="https://img.shields.io/badge/Session%20Status-F2B632?style=flat-square&logo=github&logoColor=333333" width="131" alt="Session Status"></a></p>
+</td>
+<td valign="top">
+<p>Two add-ons for Claude Code. Skill Switch turns plugin packs on only in the projects that need them, so each chat starts with fewer tokens used. Session Status shows what every session is doing, with a coloured dot on each tab in VS Code.</p>
+<p>
+<img src="https://img.shields.io/badge/Claude%20Code-1F5F4F?style=flat-square" alt="Claude Code">
+<img src="https://img.shields.io/badge/VS%20Code%20Extension-1F5F4F?style=flat-square" alt="VS Code Extension">
+<img src="https://img.shields.io/badge/Python-1F5F4F?style=flat-square" alt="Python">
+</p>
+</td>
+</tr>
+</table>
+
 ## <img src="assets/mark.svg" width="16" height="16" alt=""> Tech Stack
 
 <p>
